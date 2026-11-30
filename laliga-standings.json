@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:54:42.077Z",
+  "updated": "2026-11-30T03:43:25.827Z",
   "d1": [
     {
       "rank": 1,
@@ -92,20 +92,19 @@
       "s": "el",
       "p": 14,
       "gd": 0,
-      "form": "L,W,L,D,D",
+      "form": "W,L,D,D,W",
       "last": {
-        "opp": "Real Betis",
-        "hm": true,
-        "gf": 1,
-        "ga": 1,
-        "date": "2026-11-21T17:30Z"
+        "opp": "Real Sociedad",
+        "hm": false,
+        "gf": 4,
+        "ga": 2,
+        "date": "2026-11-29T20:00Z"
       },
       "next": {
         "opp": "Málaga CF",
         "hm": true,
         "date": "2026-12-07T20:00:00Z"
-      },
-      "mv": 4
+      }
     },
     {
       "rank": 6,
@@ -114,20 +113,19 @@
       "s": "el",
       "p": 14,
       "gd": -2,
-      "form": "W,W,L,W,L",
+      "form": "W,L,W,L,L",
       "last": {
-        "opp": "Racing de Santander",
-        "hm": false,
+        "opp": "Sevilla FC",
+        "hm": true,
         "gf": 2,
-        "ga": 3,
-        "date": "2026-11-22T15:15Z"
+        "ga": 4,
+        "date": "2026-11-29T20:00Z"
       },
       "next": {
         "opp": "Real Madrid",
         "hm": true,
         "date": "2026-12-02T18:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 7,
@@ -148,8 +146,7 @@
         "opp": "RC Deportivo La Coruña",
         "hm": true,
         "date": "2026-12-05T13:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 8,
@@ -170,8 +167,7 @@
         "opp": "Real Madrid",
         "hm": true,
         "date": "2026-12-06T15:15:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 9,
@@ -192,8 +188,7 @@
         "opp": "RCD Espanyol",
         "hm": true,
         "date": "2026-12-04T20:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 10,
@@ -214,8 +209,7 @@
         "opp": "Real Sociedad",
         "hm": true,
         "date": "2026-12-05T17:30:00Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 11,
@@ -236,8 +230,7 @@
         "opp": "Elche CF",
         "hm": true,
         "date": "2026-12-06T13:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 12,
@@ -438,17 +431,17 @@
     {
       "rank": 1,
       "name": "UD Almería",
-      "pts": 35,
+      "pts": 38,
       "s": "aup",
-      "p": 15,
-      "gd": 16,
-      "form": "D,D,W,W,W",
+      "p": 16,
+      "gd": 17,
+      "form": "D,W,W,W,W",
       "last": {
-        "opp": "AD Ceuta FC",
-        "hm": false,
-        "gf": 3,
-        "ga": 2,
-        "date": "2026-11-23T19:30Z"
+        "opp": "Sporting Gijón",
+        "hm": true,
+        "gf": 1,
+        "ga": 0,
+        "date": "2026-11-29T20:00Z"
       },
       "next": {
         "opp": "CD Castellón",
@@ -496,8 +489,7 @@
         "opp": "Sporting Gijón",
         "hm": false,
         "date": "2026-12-06T17:30Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 4,
@@ -518,8 +510,7 @@
         "opp": "Real Valladolid",
         "hm": true,
         "date": "2026-12-06T20:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 5,
@@ -540,8 +531,7 @@
         "opp": "CE Sabadell",
         "hm": false,
         "date": "2026-12-05T15:15Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 6,
@@ -583,8 +573,7 @@
         "opp": "UD Las Palmas",
         "hm": true,
         "date": "2026-12-07T17:30Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 8,
@@ -605,8 +594,7 @@
         "opp": "Córdoba CF",
         "hm": false,
         "date": "2026-12-07T17:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 9,
@@ -627,23 +615,22 @@
         "opp": "Celta Fortuna",
         "hm": false,
         "date": "2026-12-06T13:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 10,
       "name": "Sporting Gijón",
       "pts": 23,
       "s": "mid",
-      "p": 15,
-      "gd": -3,
-      "form": "L,W,L,D,L",
+      "p": 16,
+      "gd": -4,
+      "form": "W,L,D,L,L",
       "last": {
-        "opp": "UD Las Palmas",
-        "hm": true,
+        "opp": "UD Almería",
+        "hm": false,
         "gf": 0,
-        "ga": 2,
-        "date": "2026-11-22T15:15Z"
+        "ga": 1,
+        "date": "2026-11-29T20:00Z"
       },
       "next": {
         "opp": "Granada CF",

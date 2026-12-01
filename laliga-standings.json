@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T03:12:02.631Z",
+  "updated": "2026-12-01T11:13:30.491Z",
   "d1": [
     {
       "rank": 1,
@@ -230,8 +230,7 @@
         "opp": "Deportivo Alavés",
         "hm": false,
         "date": "2026-12-04T20:00:00Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 12,
@@ -252,8 +251,7 @@
         "opp": "Elche CF",
         "hm": true,
         "date": "2026-12-06T13:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 13,
@@ -358,8 +356,7 @@
         "opp": "Valencia CF",
         "hm": true,
         "date": "2026-12-06T17:30:00Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 18,
@@ -380,8 +377,7 @@
         "opp": "Rayo Vallecano",
         "hm": false,
         "date": "2026-12-05T15:15:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 19,
@@ -429,7 +425,7 @@
   "season": {
     "start": "2026-08-16",
     "end": "2027-05-30",
-    "matchday": 14
+    "matchday": 23
   },
   "d2": [
     {
@@ -808,8 +804,7 @@
         "opp": "RCD Mallorca",
         "hm": true,
         "date": "2026-12-06T13:00Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 19,
@@ -830,8 +825,7 @@
         "opp": "Burgos CF",
         "hm": false,
         "date": "2026-12-07T15:15Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 20,
@@ -1031,7 +1025,7 @@
       "s": "mid",
       "p": 11,
       "gd": -1,
-      "form": "W,L,W,W,L",
+      "form": "L,W,W,L",
       "last": {
         "opp": "Madrid CFF",
         "hm": true,

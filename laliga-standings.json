@@ -1,68 +1,70 @@
 {
-  "updated": "2026-12-02T17:52:10.316Z",
+  "updated": "2026-12-03T04:11:01.609Z",
   "d1": [
     {
       "rank": 1,
       "name": "FC Barcelona",
-      "pts": 39,
+      "pts": 42,
       "s": "cl",
-      "p": 14,
-      "gd": 40,
-      "form": "L,W,W,W,W",
+      "p": 15,
+      "gd": 41,
+      "form": "W,W,W,W,W",
       "last": {
-        "opp": "RC Deportivo La Coruña",
-        "hm": false,
-        "gf": 5,
-        "ga": 1,
-        "date": "2026-11-29T15:15Z"
-      },
-      "next": {
         "opp": "Atlético de Madrid",
         "hm": true,
-        "date": "2026-12-02T20:30:00Z"
+        "gf": 2,
+        "ga": 1,
+        "date": "2026-12-02T20:30Z"
+      },
+      "next": {
+        "opp": "RC Celta de Vigo",
+        "hm": true,
+        "date": "2026-12-05T20:00:00Z"
       }
     },
     {
       "rank": 2,
-      "name": "Atlético de Madrid",
-      "pts": 34,
+      "name": "Real Madrid",
+      "pts": 36,
       "s": "cl",
-      "p": 14,
-      "gd": 17,
-      "form": "W,W,L,W,W",
+      "p": 15,
+      "gd": 25,
+      "form": "W,W,W,L,W",
       "last": {
-        "opp": "Elche CF",
+        "opp": "Real Sociedad",
         "hm": false,
-        "gf": 3,
-        "ga": 2,
-        "date": "2026-11-28T17:30Z"
+        "gf": 4,
+        "ga": 0,
+        "date": "2026-12-02T18:00Z"
       },
       "next": {
-        "opp": "FC Barcelona",
+        "opp": "Athletic Club",
         "hm": false,
-        "date": "2026-12-02T20:30:00Z"
-      }
+        "date": "2026-12-06T15:15:00Z"
+      },
+      "mv": 1
     },
     {
       "rank": 3,
-      "name": "Real Madrid",
-      "pts": 33,
+      "name": "Atlético de Madrid",
+      "pts": 34,
       "s": "cl",
-      "p": 14,
-      "gd": 21,
-      "form": "W,W,W,W,L",
+      "p": 15,
+      "gd": 16,
+      "form": "W,L,W,W,L",
       "last": {
-        "opp": "Deportivo Alavés",
-        "hm": true,
+        "opp": "FC Barcelona",
+        "hm": false,
         "gf": 1,
         "ga": 2,
-        "date": "2026-11-28T20:00Z"
+        "date": "2026-12-02T20:30Z"
       },
       "next": {
-        "opp": "Real Sociedad",
-        "hm": false,
-        "date": "2026-12-02T18:00:00Z"
-      }
+        "opp": "Real Betis",
+        "hm": true,
+        "date": "2026-12-06T20:00:00Z"
+      },
+      "mv": -1
     },
     {
       "rank": 4,
@@ -111,20 +113,20 @@
       "name": "Real Sociedad",
       "pts": 22,
       "s": "el",
-      "p": 14,
-      "gd": -2,
-      "form": "W,L,W,L,L",
+      "p": 15,
+      "gd": -6,
+      "form": "L,W,L,L,L",
       "last": {
-        "opp": "Sevilla FC",
-        "hm": true,
-        "gf": 2,
-        "ga": 4,
-        "date": "2026-11-29T20:00Z"
-      },
-      "next": {
         "opp": "Real Madrid",
         "hm": true,
-        "date": "2026-12-02T18:00:00Z"
+        "gf": 0,
+        "ga": 4,
+        "date": "2026-12-02T18:00Z"
+      },
+      "next": {
+        "opp": "Villarreal CF",
+        "hm": false,
+        "date": "2026-12-05T17:30:00Z"
       }
     },
     {

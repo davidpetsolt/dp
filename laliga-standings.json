@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:17:54.587Z",
+  "updated": "2026-12-04T21:12:23.808Z",
   "d1": [
     {
       "rank": 1,
@@ -129,9 +129,31 @@
     },
     {
       "rank": 7,
-      "name": "Racing de Santander",
+      "name": "Deportivo Alavés",
       "pts": 20,
       "s": "conf",
+      "p": 15,
+      "gd": 1,
+      "form": "D,L,D,W,W",
+      "last": {
+        "opp": "Real Madrid",
+        "hm": false,
+        "gf": 2,
+        "ga": 1,
+        "date": "2026-11-28T20:00Z"
+      },
+      "next": {
+        "opp": "Levante UD",
+        "hm": false,
+        "date": "2026-12-12T13:00:00Z"
+      },
+      "mv": 2
+    },
+    {
+      "rank": 8,
+      "name": "Racing de Santander",
+      "pts": 20,
+      "s": "mid",
       "p": 14,
       "gd": -10,
       "form": "W,L,W,W,W",
@@ -146,10 +168,11 @@
         "opp": "RC Deportivo La Coruña",
         "hm": true,
         "date": "2026-12-05T13:00:00Z"
-      }
+      },
+      "mv": -1
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Athletic Club",
       "pts": 19,
       "s": "mid",
@@ -167,28 +190,8 @@
         "opp": "Real Madrid",
         "hm": true,
         "date": "2026-12-06T15:15:00Z"
-      }
-    },
-    {
-      "rank": 9,
-      "name": "Deportivo Alavés",
-      "pts": 19,
-      "s": "mid",
-      "p": 14,
-      "gd": 1,
-      "form": "D,L,D,W,W",
-      "last": {
-        "opp": "Real Madrid",
-        "hm": false,
-        "gf": 2,
-        "ga": 1,
-        "date": "2026-11-28T20:00Z"
       },
-      "next": {
-        "opp": "RCD Espanyol",
-        "hm": true,
-        "date": "2026-12-04T20:00:00Z"
-      }
+      "mv": -1
     },
     {
       "rank": 10,
@@ -214,9 +217,9 @@
     {
       "rank": 11,
       "name": "RCD Espanyol",
-      "pts": 16,
+      "pts": 17,
       "s": "mid",
-      "p": 14,
+      "p": 15,
       "gd": 0,
       "form": "L,W,D,W,D",
       "last": {
@@ -227,9 +230,9 @@
         "date": "2026-11-30T20:00Z"
       },
       "next": {
-        "opp": "Deportivo Alavés",
-        "hm": false,
-        "date": "2026-12-04T20:00:00Z"
+        "opp": "RC Celta de Vigo",
+        "hm": true,
+        "date": "2026-12-14T20:00:00Z"
       }
     },
     {

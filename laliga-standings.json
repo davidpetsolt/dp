@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:12:23.808Z",
+  "updated": "2026-12-05T03:51:18.995Z",
   "d1": [
     {
       "rank": 1,
@@ -134,20 +134,19 @@
       "s": "conf",
       "p": 15,
       "gd": 1,
-      "form": "D,L,D,W,W",
+      "form": "L,D,W,W,D",
       "last": {
-        "opp": "Real Madrid",
-        "hm": false,
+        "opp": "RCD Espanyol",
+        "hm": true,
         "gf": 2,
-        "ga": 1,
-        "date": "2026-11-28T20:00Z"
+        "ga": 2,
+        "date": "2026-12-04T20:00Z"
       },
       "next": {
         "opp": "Levante UD",
         "hm": false,
         "date": "2026-12-12T13:00:00Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 8,
@@ -168,8 +167,7 @@
         "opp": "RC Deportivo La Coruña",
         "hm": true,
         "date": "2026-12-05T13:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 9,
@@ -190,8 +188,7 @@
         "opp": "Real Madrid",
         "hm": true,
         "date": "2026-12-06T15:15:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 10,
@@ -221,13 +218,13 @@
       "s": "mid",
       "p": 15,
       "gd": 0,
-      "form": "L,W,D,W,D",
+      "form": "W,D,W,D,D",
       "last": {
-        "opp": "Getafe CF",
-        "hm": true,
-        "gf": 0,
-        "ga": 0,
-        "date": "2026-11-30T20:00Z"
+        "opp": "Deportivo Alavés",
+        "hm": false,
+        "gf": 2,
+        "ga": 2,
+        "date": "2026-12-04T20:00Z"
       },
       "next": {
         "opp": "RC Celta de Vigo",

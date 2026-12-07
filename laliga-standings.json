@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:48:50.807Z",
+  "updated": "2026-12-07T16:02:18.482Z",
   "d1": [
     {
       "rank": 1,
@@ -510,8 +510,7 @@
         "opp": "Granada CF",
         "hm": false,
         "date": "2026-12-13T15:15Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 5,
@@ -532,8 +531,7 @@
         "opp": "CD Castellón",
         "hm": false,
         "date": "2026-12-09T20:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 6,
@@ -554,8 +552,7 @@
         "opp": "FC Andorra",
         "hm": false,
         "date": "2026-12-09T20:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 7,
@@ -573,9 +570,9 @@
         "date": "2026-11-28T17:30Z"
       },
       "next": {
-        "opp": "Cádiz CF",
-        "hm": true,
-        "date": "2026-12-07T15:15Z"
+        "opp": "RCD Mallorca",
+        "hm": false,
+        "date": "2026-12-13T17:30Z"
       }
     },
     {
@@ -846,9 +843,9 @@
         "date": "2026-11-29T17:30Z"
       },
       "next": {
-        "opp": "Burgos CF",
-        "hm": false,
-        "date": "2026-12-07T15:15Z"
+        "opp": "CE Sabadell",
+        "hm": true,
+        "date": "2026-12-12T15:15Z"
       }
     },
     {

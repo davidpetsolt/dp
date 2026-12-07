@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:56:09.838Z",
+  "updated": "2026-12-07T03:48:50.807Z",
   "d1": [
     {
       "rank": 1,
@@ -46,17 +46,17 @@
     {
       "rank": 3,
       "name": "Atlético de Madrid",
-      "pts": 37,
+      "pts": 34,
       "s": "cl",
       "p": 16,
-      "gd": 17,
-      "form": "W,L,W,W,L",
+      "gd": 15,
+      "form": "L,W,W,L,L",
       "last": {
-        "opp": "FC Barcelona",
-        "hm": false,
-        "gf": 1,
-        "ga": 2,
-        "date": "2026-12-02T20:30Z"
+        "opp": "Real Betis",
+        "hm": true,
+        "gf": 5,
+        "ga": 6,
+        "date": "2026-12-06T20:00Z"
       },
       "next": {
         "opp": "Valencia CF",
@@ -67,17 +67,17 @@
     {
       "rank": 4,
       "name": "Real Betis",
-      "pts": 27,
+      "pts": 30,
       "s": "cl",
       "p": 15,
-      "gd": 3,
-      "form": "D,W,W,D,L",
+      "gd": 5,
+      "form": "W,W,D,L,W",
       "last": {
-        "opp": "Rayo Vallecano",
-        "hm": true,
-        "gf": 0,
-        "ga": 1,
-        "date": "2026-11-28T13:00Z"
+        "opp": "Atlético de Madrid",
+        "hm": false,
+        "gf": 6,
+        "ga": 5,
+        "date": "2026-12-06T20:00Z"
       },
       "next": {
         "opp": "Racing de Santander",
@@ -167,8 +167,7 @@
         "opp": "Rayo Vallecano",
         "hm": false,
         "date": "2026-12-09T19:00:00Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 9,
@@ -189,8 +188,7 @@
         "opp": "Levante UD",
         "hm": false,
         "date": "2026-12-12T13:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 10,
@@ -211,8 +209,7 @@
         "opp": "Real Betis",
         "hm": false,
         "date": "2026-12-12T20:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 11,
@@ -317,8 +314,7 @@
         "opp": "Atlético de Madrid",
         "hm": false,
         "date": "2026-12-13T13:00:00Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 16,
@@ -339,8 +335,7 @@
         "opp": "RCD Espanyol",
         "hm": false,
         "date": "2026-12-14T20:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 17,
@@ -498,6 +493,28 @@
     },
     {
       "rank": 4,
+      "name": "Girona FC",
+      "pts": 30,
+      "s": "plo",
+      "p": 17,
+      "gd": 13,
+      "form": "L,W,W,L,W",
+      "last": {
+        "opp": "Real Valladolid",
+        "hm": true,
+        "gf": 2,
+        "ga": 0,
+        "date": "2026-12-06T20:00Z"
+      },
+      "next": {
+        "opp": "Granada CF",
+        "hm": false,
+        "date": "2026-12-13T15:15Z"
+      },
+      "mv": 2
+    },
+    {
+      "rank": 5,
       "name": "SD Eibar",
       "pts": 28,
       "s": "plo",
@@ -515,10 +532,11 @@
         "opp": "CD Castellón",
         "hm": false,
         "date": "2026-12-09T20:00Z"
-      }
+      },
+      "mv": -1
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "RCD Mallorca",
       "pts": 28,
       "s": "plo",
@@ -536,28 +554,6 @@
         "opp": "FC Andorra",
         "hm": false,
         "date": "2026-12-09T20:00Z"
-      },
-      "mv": 4
-    },
-    {
-      "rank": 6,
-      "name": "Girona FC",
-      "pts": 27,
-      "s": "plo",
-      "p": 16,
-      "gd": 11,
-      "form": "L,L,W,W,L",
-      "last": {
-        "opp": "CD Eldense",
-        "hm": false,
-        "gf": 2,
-        "ga": 3,
-        "date": "2026-11-28T15:15Z"
-      },
-      "next": {
-        "opp": "Granada CF",
-        "hm": false,
-        "date": "2026-12-13T15:15Z"
       },
       "mv": -1
     },
@@ -580,8 +576,7 @@
         "opp": "Cádiz CF",
         "hm": true,
         "date": "2026-12-07T15:15Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 8,
@@ -602,8 +597,7 @@
         "opp": "UD Las Palmas",
         "hm": true,
         "date": "2026-12-07T17:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 9,
@@ -624,8 +618,7 @@
         "opp": "Córdoba CF",
         "hm": false,
         "date": "2026-12-07T17:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 10,
@@ -653,15 +646,15 @@
       "name": "Real Valladolid",
       "pts": 22,
       "s": "mid",
-      "p": 16,
-      "gd": 3,
-      "form": "W,W,L,D,W",
+      "p": 17,
+      "gd": 1,
+      "form": "W,L,D,W,L",
       "last": {
-        "opp": "Real Sociedad B",
-        "hm": true,
-        "gf": 3,
-        "ga": 1,
-        "date": "2026-11-28T20:00Z"
+        "opp": "Girona FC",
+        "hm": false,
+        "gf": 0,
+        "ga": 2,
+        "date": "2026-12-06T20:00Z"
       },
       "next": {
         "opp": "CD Tenerife",

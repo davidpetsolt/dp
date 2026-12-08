@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:52:58.424Z",
+  "updated": "2026-12-08T15:49:08.374Z",
   "d1": [
     {
       "rank": 1,
@@ -920,7 +920,7 @@
       "s": "wcl",
       "p": 12,
       "gd": 9,
-      "form": "W,W,D,D,W",
+      "form": "W,D,D,W",
       "last": {
         "opp": "Granada CF",
         "hm": false,
@@ -950,13 +950,35 @@
         "date": "2026-11-21T16:00Z"
       },
       "next": {
-        "opp": "CD Tenerife",
-        "hm": true,
-        "date": "2026-12-08T15:00Z"
+        "opp": "Real Sociedad",
+        "hm": false,
+        "date": "2026-12-13T11:00Z"
       }
     },
     {
       "rank": 4,
+      "name": "Athletic Club",
+      "pts": 20,
+      "s": "mid",
+      "p": 13,
+      "gd": -1,
+      "form": "L,D,W,L,D",
+      "last": {
+        "opp": "Deportivo Alavés",
+        "hm": true,
+        "gf": 2,
+        "ga": 2,
+        "date": "2026-12-08T11:00Z"
+      },
+      "next": {
+        "opp": "Granada CF",
+        "hm": false,
+        "date": "2026-12-13T11:00Z"
+      },
+      "mv": 1
+    },
+    {
+      "rank": 5,
       "name": "Madrid CFF",
       "pts": 20,
       "s": "mid",
@@ -974,28 +996,8 @@
         "opp": "Real Madrid",
         "hm": false,
         "date": "2026-12-08T18:00Z"
-      }
-    },
-    {
-      "rank": 5,
-      "name": "Athletic Club",
-      "pts": 19,
-      "s": "mid",
-      "p": 12,
-      "gd": -1,
-      "form": "D,L,D,W,L",
-      "last": {
-        "opp": "FC Barcelona",
-        "hm": false,
-        "gf": 0,
-        "ga": 6,
-        "date": "2026-11-22T18:00Z"
       },
-      "next": {
-        "opp": "Deportivo Alavés",
-        "hm": true,
-        "date": "2026-12-08T11:00Z"
-      }
+      "mv": -1
     },
     {
       "rank": 6,
@@ -1004,7 +1006,7 @@
       "s": "mid",
       "p": 12,
       "gd": 3,
-      "form": "D,W,W,L,W",
+      "form": "W,W,L,W",
       "last": {
         "opp": "Valencia CF",
         "hm": true,
@@ -1025,7 +1027,7 @@
       "s": "mid",
       "p": 11,
       "gd": -1,
-      "form": "L,W,W,L",
+      "form": "W,W,L",
       "last": {
         "opp": "Madrid CFF",
         "hm": true,
@@ -1034,9 +1036,9 @@
         "date": "2026-11-22T16:00Z"
       },
       "next": {
-        "opp": "Atlético de Madrid",
-        "hm": false,
-        "date": "2026-12-08T15:00Z"
+        "opp": "SD Eibar",
+        "hm": true,
+        "date": "2026-12-13T16:30Z"
       }
     },
     {
@@ -1067,7 +1069,7 @@
       "s": "mid",
       "p": 12,
       "gd": -4,
-      "form": "D,D,W,L,W",
+      "form": "D,W,L,W",
       "last": {
         "opp": "Sevilla FC",
         "hm": true,
@@ -1083,6 +1085,28 @@
     },
     {
       "rank": 10,
+      "name": "FC Badalona Women",
+      "pts": 15,
+      "s": "mid",
+      "p": 13,
+      "gd": -9,
+      "form": "L,L,D,W,W",
+      "last": {
+        "opp": "Valencia CF",
+        "hm": true,
+        "gf": 3,
+        "ga": 2,
+        "date": "2026-12-08T12:00Z"
+      },
+      "next": {
+        "opp": "Madrid CFF",
+        "hm": false,
+        "date": "2026-12-12T14:30Z"
+      },
+      "mv": 2
+    },
+    {
+      "rank": 11,
       "name": "Deportivo Abanca",
       "pts": 12,
       "s": "mid",
@@ -1100,10 +1124,11 @@
         "opp": "Real Sociedad",
         "hm": true,
         "date": "2026-12-09T17:00Z"
-      }
+      },
+      "mv": -1
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "SD Eibar",
       "pts": 12,
       "s": "mid",
@@ -1121,31 +1146,33 @@
         "opp": "Logroño United",
         "hm": true,
         "date": "2026-12-09T18:00Z"
-      }
-    },
-    {
-      "rank": 12,
-      "name": "FC Badalona Women",
-      "pts": 12,
-      "s": "mid",
-      "p": 12,
-      "gd": -10,
-      "form": "L,L,L,D,W",
-      "last": {
-        "opp": "Deportivo Abanca",
-        "hm": true,
-        "gf": 2,
-        "ga": 1,
-        "date": "2026-11-21T11:00Z"
       },
-      "next": {
-        "opp": "Valencia CF",
-        "hm": true,
-        "date": "2026-12-08T12:00Z"
-      }
+      "mv": -1
     },
     {
       "rank": 13,
+      "name": "Deportivo Alavés",
+      "pts": 12,
+      "s": "mid",
+      "p": 12,
+      "gd": -8,
+      "form": "L,D,W,L,D",
+      "last": {
+        "opp": "Athletic Club",
+        "hm": false,
+        "gf": 2,
+        "ga": 2,
+        "date": "2026-12-08T11:00Z"
+      },
+      "next": {
+        "opp": "Real Madrid",
+        "hm": true,
+        "date": "2026-12-12T19:30Z"
+      },
+      "mv": 1
+    },
+    {
+      "rank": 14,
       "name": "Granada CF",
       "pts": 12,
       "s": "mid",
@@ -1163,28 +1190,8 @@
         "opp": "Sevilla FC",
         "hm": false,
         "date": "2026-12-09T19:00Z"
-      }
-    },
-    {
-      "rank": 14,
-      "name": "Deportivo Alavés",
-      "pts": 11,
-      "s": "mid",
-      "p": 11,
-      "gd": -8,
-      "form": "L,D,W,L",
-      "last": {
-        "opp": "Logroño United",
-        "hm": false,
-        "gf": 1,
-        "ga": 3,
-        "date": "2026-11-21T18:00Z"
       },
-      "next": {
-        "opp": "Athletic Club",
-        "hm": false,
-        "date": "2026-12-08T11:00Z"
-      }
+      "mv": -1
     },
     {
       "rank": 15,
@@ -1193,7 +1200,7 @@
       "s": "rel",
       "p": 12,
       "gd": -7,
-      "form": "D,L,D,L,L",
+      "form": "L,D,L,L",
       "last": {
         "opp": "Real Sociedad",
         "hm": false,
@@ -1212,20 +1219,20 @@
       "name": "Valencia CF",
       "pts": 7,
       "s": "rel",
-      "p": 12,
-      "gd": -13,
-      "form": "W,W,D,L",
+      "p": 13,
+      "gd": -14,
+      "form": "W,W,D,L,L",
       "last": {
-        "opp": "RCD Espanyol",
-        "hm": false,
-        "gf": 0,
-        "ga": 2,
-        "date": "2026-11-23T19:00Z"
-      },
-      "next": {
         "opp": "FC Badalona Women",
         "hm": false,
+        "gf": 2,
+        "ga": 3,
         "date": "2026-12-08T12:00Z"
+      },
+      "next": {
+        "opp": "FC Barcelona",
+        "hm": true,
+        "date": "2026-12-12T15:30Z"
       }
     }
   ]

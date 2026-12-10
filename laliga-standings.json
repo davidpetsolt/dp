@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:40:38.052Z",
+  "updated": "2026-12-10T10:50:12.667Z",
   "d1": [
     {
       "rank": 1,
@@ -125,8 +125,7 @@
         "opp": "RC Deportivo La Coruña",
         "hm": false,
         "date": "2026-12-13T15:15:00Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 7,
@@ -147,8 +146,7 @@
         "opp": "Getafe CF",
         "hm": true,
         "date": "2026-12-13T17:30:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 8,
@@ -169,8 +167,7 @@
         "opp": "Rayo Vallecano",
         "hm": true,
         "date": "2026-12-12T15:15:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 9,
@@ -450,8 +447,7 @@
         "opp": "Córdoba CF",
         "hm": false,
         "date": "2026-12-13T17:30Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 2,
@@ -472,8 +468,7 @@
         "opp": "Albacete Balompié",
         "hm": true,
         "date": "2026-12-11T19:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 3,
@@ -578,8 +573,7 @@
         "opp": "Burgos CF",
         "hm": true,
         "date": "2026-12-13T17:30Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 8,
@@ -600,8 +594,7 @@
         "opp": "Sporting Gijón",
         "hm": true,
         "date": "2026-12-13T13:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 9,
@@ -664,8 +657,7 @@
         "opp": "Real Valladolid",
         "hm": false,
         "date": "2026-12-13T20:00Z"
-      },
-      "mv": 4
+      }
     },
     {
       "rank": 12,
@@ -686,8 +678,7 @@
         "opp": "CD Tenerife",
         "hm": true,
         "date": "2026-12-13T20:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 13,
@@ -708,8 +699,7 @@
         "opp": "Real Sociedad B",
         "hm": true,
         "date": "2026-12-12T17:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 14,
@@ -730,8 +720,7 @@
         "opp": "Cádiz CF",
         "hm": false,
         "date": "2026-12-12T15:15Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 15,
@@ -752,8 +741,7 @@
         "opp": "FC Andorra",
         "hm": true,
         "date": "2026-12-14T19:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 16,
@@ -816,8 +804,7 @@
         "opp": "CD Eldense",
         "hm": false,
         "date": "2026-12-14T19:30Z"
-      },
-      "mv": 3
+      }
     },
     {
       "rank": 19,
@@ -838,8 +825,7 @@
         "opp": "Real Oviedo",
         "hm": false,
         "date": "2026-12-12T17:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 20,
@@ -860,8 +846,7 @@
         "opp": "UD Las Palmas",
         "hm": false,
         "date": "2026-12-12T20:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 21,
@@ -882,8 +867,7 @@
         "opp": "CE Sabadell",
         "hm": true,
         "date": "2026-12-12T15:15Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 22,
@@ -1032,8 +1016,7 @@
         "opp": "Deportivo Abanca",
         "hm": true,
         "date": "2026-12-13T17:30Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 7,
@@ -1054,8 +1037,7 @@
         "opp": "Sevilla FC",
         "hm": true,
         "date": "2026-12-13T15:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 8,
@@ -1076,8 +1058,7 @@
         "opp": "SD Eibar",
         "hm": true,
         "date": "2026-12-13T16:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 9,
@@ -1161,8 +1142,7 @@
         "opp": "RCD Espanyol",
         "hm": false,
         "date": "2026-12-13T15:00Z"
-      },
-      "mv": 3
+      }
     },
     {
       "rank": 13,
@@ -1183,8 +1163,7 @@
         "opp": "CD Tenerife",
         "hm": false,
         "date": "2026-12-13T16:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 14,
@@ -1205,8 +1184,7 @@
         "opp": "Real Madrid",
         "hm": true,
         "date": "2026-12-12T19:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 15,
@@ -1227,8 +1205,7 @@
         "opp": "Athletic Club",
         "hm": true,
         "date": "2026-12-13T11:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 16,

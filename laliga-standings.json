@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:48:00.640Z",
+  "updated": "2026-12-11T21:17:20.858Z",
   "d1": [
     {
       "rank": 1,
@@ -88,9 +88,9 @@
     {
       "rank": 5,
       "name": "Sevilla FC",
-      "pts": 25,
+      "pts": 26,
       "s": "el",
-      "p": 15,
+      "p": 16,
       "gd": 5,
       "form": "L,D,D,W,W",
       "last": {
@@ -101,9 +101,9 @@
         "date": "2026-12-07T20:00Z"
       },
       "next": {
-        "opp": "Elche CF",
-        "hm": false,
-        "date": "2026-12-11T20:00:00Z"
+        "opp": "Racing de Santander",
+        "hm": true,
+        "date": "2026-12-19T13:00:00Z"
       }
     },
     {
@@ -382,9 +382,9 @@
     {
       "rank": 19,
       "name": "Elche CF",
-      "pts": 11,
+      "pts": 12,
       "s": "rel",
-      "p": 15,
+      "p": 16,
       "gd": -9,
       "form": "L,L,D,L,L",
       "last": {
@@ -395,9 +395,9 @@
         "date": "2026-12-06T13:00Z"
       },
       "next": {
-        "opp": "Sevilla FC",
-        "hm": true,
-        "date": "2026-12-11T20:00:00Z"
+        "opp": "Deportivo Alavés",
+        "hm": false,
+        "date": "2026-12-20T17:30:00Z"
       }
     },
     {
@@ -465,9 +465,9 @@
         "date": "2026-12-06T15:15Z"
       },
       "next": {
-        "opp": "Albacete Balompié",
+        "opp": "Real Valladolid",
         "hm": true,
-        "date": "2026-12-11T19:30Z"
+        "date": "2026-12-19T20:00Z"
       }
     },
     {
@@ -780,9 +780,9 @@
         "date": "2026-12-06T17:30Z"
       },
       "next": {
-        "opp": "UD Almería",
-        "hm": false,
-        "date": "2026-12-11T19:30Z"
+        "opp": "RCD Mallorca",
+        "hm": true,
+        "date": "2026-12-20T13:00Z"
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:58:57.211Z",
+  "updated": "2026-12-14T10:14:58.048Z",
   "d1": [
     {
       "rank": 1,
@@ -531,8 +531,7 @@
         "opp": "Albacete Balompié",
         "hm": false,
         "date": "2026-12-20T13:00Z"
-      },
-      "mv": 3
+      }
     },
     {
       "rank": 6,
@@ -553,8 +552,7 @@
         "opp": "Girona FC",
         "hm": true,
         "date": "2026-12-19T17:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 7,
@@ -596,8 +594,7 @@
         "opp": "Real Sociedad B",
         "hm": false,
         "date": "2026-12-19T17:30Z"
-      },
-      "mv": -2
+      }
     },
     {
       "rank": 9,
@@ -639,8 +636,7 @@
         "opp": "UD Almería",
         "hm": false,
         "date": "2026-12-19T20:00Z"
-      },
-      "mv": 3
+      }
     },
     {
       "rank": 11,
@@ -661,8 +657,7 @@
         "opp": "CD Tenerife",
         "hm": false,
         "date": "2026-12-20T15:15Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 12,
@@ -683,8 +678,7 @@
         "opp": "CD Leganés",
         "hm": true,
         "date": "2026-12-20T17:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 13,
@@ -705,8 +699,7 @@
         "opp": "Real Oviedo",
         "hm": true,
         "date": "2026-12-20T15:15Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 14,

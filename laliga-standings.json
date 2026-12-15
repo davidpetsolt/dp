@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:27:21.845Z",
+  "updated": "2026-12-15T10:19:52.260Z",
   "d1": [
     {
       "rank": 1,
@@ -213,28 +213,6 @@
     },
     {
       "rank": 11,
-      "name": "RCD Espanyol",
-      "pts": 20,
-      "s": "mid",
-      "p": 16,
-      "gd": 1,
-      "form": "D,W,D,D",
-      "last": {
-        "opp": "Deportivo Alavés",
-        "hm": false,
-        "gf": 2,
-        "ga": 2,
-        "date": "2026-12-04T20:00Z"
-      },
-      "next": {
-        "opp": "Valencia CF",
-        "hm": false,
-        "date": "2026-12-19T15:15:00Z"
-      },
-      "mv": 3
-    },
-    {
-      "rank": 12,
       "name": "RC Deportivo La Coruña",
       "pts": 19,
       "s": "mid",
@@ -253,10 +231,10 @@
         "hm": true,
         "date": "2026-12-20T20:00:00Z"
       },
-      "mv": -1
+      "mv": 1
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "CA Osasuna",
       "pts": 19,
       "s": "mid",
@@ -275,7 +253,29 @@
         "hm": true,
         "date": "2026-12-19T17:30:00Z"
       },
-      "mv": -1
+      "mv": 1
+    },
+    {
+      "rank": 13,
+      "name": "RCD Espanyol",
+      "pts": 18,
+      "s": "mid",
+      "p": 16,
+      "gd": 0,
+      "form": "D,W,D,D,D",
+      "last": {
+        "opp": "RC Celta de Vigo",
+        "hm": true,
+        "gf": 1,
+        "ga": 1,
+        "date": "2026-12-14T20:00Z"
+      },
+      "next": {
+        "opp": "Valencia CF",
+        "hm": false,
+        "date": "2026-12-19T15:15:00Z"
+      },
+      "mv": -2
     },
     {
       "rank": 14,
@@ -296,8 +296,7 @@
         "opp": "Málaga CF",
         "hm": true,
         "date": "2026-12-20T13:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 15,
@@ -323,17 +322,17 @@
     {
       "rank": 16,
       "name": "RC Celta de Vigo",
-      "pts": 13,
+      "pts": 14,
       "s": "mid",
       "p": 16,
-      "gd": -6,
-      "form": "L,D,L,L,L",
+      "gd": -5,
+      "form": "D,L,L,L,D",
       "last": {
-        "opp": "FC Barcelona",
+        "opp": "RCD Espanyol",
         "hm": false,
         "gf": 1,
-        "ga": 4,
-        "date": "2026-12-05T20:00Z"
+        "ga": 1,
+        "date": "2026-12-14T20:00Z"
       },
       "next": {
         "opp": "Atlético de Madrid",
@@ -731,15 +730,15 @@
       "name": "CD Eldense",
       "pts": 21,
       "s": "mid",
-      "p": 17,
-      "gd": -5,
-      "form": "L,W,L,W,D",
+      "p": 18,
+      "gd": -6,
+      "form": "W,L,W,D,L",
       "last": {
-        "opp": "CD Tenerife",
-        "hm": false,
+        "opp": "FC Andorra",
+        "hm": true,
         "gf": 1,
-        "ga": 1,
-        "date": "2026-12-05T20:00Z"
+        "ga": 2,
+        "date": "2026-12-14T19:30Z"
       },
       "next": {
         "opp": "Celta Fortuna",
@@ -749,6 +748,28 @@
     },
     {
       "rank": 16,
+      "name": "FC Andorra",
+      "pts": 20,
+      "s": "mid",
+      "p": 18,
+      "gd": -8,
+      "form": "L,L,W,W,W",
+      "last": {
+        "opp": "CD Eldense",
+        "hm": false,
+        "gf": 2,
+        "ga": 1,
+        "date": "2026-12-14T19:30Z"
+      },
+      "next": {
+        "opp": "Cádiz CF",
+        "hm": true,
+        "date": "2026-12-20T17:30Z"
+      },
+      "mv": 2
+    },
+    {
+      "rank": 17,
       "name": "CD Leganés",
       "pts": 20,
       "s": "mid",
@@ -766,10 +787,11 @@
         "opp": "Sporting Gijón",
         "hm": false,
         "date": "2026-12-20T17:30Z"
-      }
+      },
+      "mv": -1
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Albacete Balompié",
       "pts": 18,
       "s": "mid",
@@ -787,28 +809,8 @@
         "opp": "RCD Mallorca",
         "hm": true,
         "date": "2026-12-20T13:00Z"
-      }
-    },
-    {
-      "rank": 18,
-      "name": "FC Andorra",
-      "pts": 17,
-      "s": "mid",
-      "p": 17,
-      "gd": -9,
-      "form": "L,L,L,W,W",
-      "last": {
-        "opp": "RCD Mallorca",
-        "hm": true,
-        "gf": 1,
-        "ga": 0,
-        "date": "2026-12-09T20:00Z"
       },
-      "next": {
-        "opp": "Cádiz CF",
-        "hm": true,
-        "date": "2026-12-20T17:30Z"
-      }
+      "mv": -1
     },
     {
       "rank": 19,

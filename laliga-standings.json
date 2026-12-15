@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:19:52.260Z",
+  "updated": "2026-12-15T16:15:06.696Z",
   "d1": [
     {
       "rank": 1,
@@ -230,8 +230,7 @@
         "opp": "Real Madrid",
         "hm": true,
         "date": "2026-12-20T20:00:00Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 12,
@@ -252,8 +251,7 @@
         "opp": "Villarreal CF",
         "hm": true,
         "date": "2026-12-19T17:30:00Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 13,
@@ -274,8 +272,7 @@
         "opp": "Valencia CF",
         "hm": false,
         "date": "2026-12-19T15:15:00Z"
-      },
-      "mv": -2
+      }
     },
     {
       "rank": 14,
@@ -765,8 +762,7 @@
         "opp": "Cádiz CF",
         "hm": true,
         "date": "2026-12-20T17:30Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 17,
@@ -787,8 +783,7 @@
         "opp": "Sporting Gijón",
         "hm": false,
         "date": "2026-12-20T17:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 18,
@@ -809,8 +804,7 @@
         "opp": "RCD Mallorca",
         "hm": true,
         "date": "2026-12-20T13:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 19,

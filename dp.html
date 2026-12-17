@@ -185,6 +185,10 @@
     .trip-mini b { font-weight: 600; font-size: 15px; line-height: 1.2; }
     .trip-mini small { font-family: "IBM Plex Mono", monospace; font-size: 11px; color: var(--accent-text); margin-top: 2px; }
 
+    /* Half-Ass, crossed out like the page's own logo. */
+    .trip-mini .strike { position: relative; display: inline-block; }
+    .strike::after { content: ""; position: absolute; left: -.08em; right: -.08em; top: 52%; height: .14em; background: #ff6000; transform: translateY(-50%) rotate(-3deg); }
+
     /* Side-by-side cards (Work). */
     .pages.cols { grid-template-columns: 1fr 1fr; }
 
@@ -317,10 +321,10 @@
           <span><b>Japan</b><small>20-Nov to 30-Nov-2026</small></span>
         </a>
       </li>
-      <li data-end="2027-05-01">
+      <li data-end="2027-08-23">
         <a class="trip-mini trip-mini--has" href="half">
           <img src="apple-touch-icon-has.png" alt="" width="44" height="44">
-          <span><b>Half-Ass Shenanigans</b><small>2027 · still picking</small></span>
+          <span><b><span class="strike">Half-Ass</span> Shenanigans</b><small>Reykjavík · <i style="font-style:normal;white-space:nowrap">21-Aug-2027</i></small></span>
         </a>
       </li>
     </ul>

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:27:54.687Z",
+  "updated": "2026-12-20T10:20:47.798Z",
   "d1": [
     {
       "rank": 1,
@@ -125,8 +125,7 @@
         "opp": "Sevilla FC",
         "hm": true,
         "date": "2027-01-03T13:00:00Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 7,
@@ -147,8 +146,7 @@
         "opp": "CA Osasuna",
         "hm": true,
         "date": "2027-01-02T17:30:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 8,
@@ -169,8 +167,7 @@
         "opp": "Real Betis",
         "hm": true,
         "date": "2026-12-21T20:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 9,
@@ -492,8 +489,7 @@
         "opp": "Real Valladolid",
         "hm": false,
         "date": "2027-01-02T17:30Z"
-      },
-      "mv": 3
+      }
     },
     {
       "rank": 4,
@@ -514,8 +510,7 @@
         "opp": "Real Sociedad B",
         "hm": true,
         "date": "2027-01-02T13:00Z"
-      },
-      "mv": 3
+      }
     },
     {
       "rank": 5,
@@ -536,8 +531,7 @@
         "opp": "CD Castellón",
         "hm": false,
         "date": "2026-12-20T20:00Z"
-      },
-      "mv": -2
+      }
     },
     {
       "rank": 6,
@@ -558,8 +552,7 @@
         "opp": "CE Sabadell",
         "hm": true,
         "date": "2027-01-02T15:15Z"
-      },
-      "mv": -2
+      }
     },
     {
       "rank": 7,
@@ -580,8 +573,7 @@
         "opp": "Albacete Balompié",
         "hm": false,
         "date": "2026-12-20T13:00Z"
-      },
-      "mv": -2
+      }
     },
     {
       "rank": 8,
@@ -623,8 +615,7 @@
         "opp": "Burgos CF",
         "hm": true,
         "date": "2027-01-02T17:30Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 10,
@@ -645,8 +636,7 @@
         "opp": "CD Tenerife",
         "hm": true,
         "date": "2027-01-03T17:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 11,
@@ -835,8 +825,7 @@
         "opp": "SD Eibar",
         "hm": false,
         "date": "2027-01-02T13:00Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 20,
@@ -857,8 +846,7 @@
         "opp": "CD Eldense",
         "hm": true,
         "date": "2026-12-21T19:30Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 21,

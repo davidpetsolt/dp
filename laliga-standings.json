@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:29:37.509Z",
+  "updated": "2026-12-21T01:34:29.508Z",
   "d1": [
     {
       "rank": 1,
@@ -25,22 +25,22 @@
     {
       "rank": 2,
       "name": "Real Madrid",
-      "pts": 40,
+      "pts": 43,
       "s": "cl",
-      "p": 17,
-      "gd": 30,
-      "form": "W,L,W,D,W",
+      "p": 18,
+      "gd": 33,
+      "form": "L,W,D,W,W",
       "last": {
-        "opp": "CA Osasuna",
-        "hm": true,
-        "gf": 5,
-        "ga": 0,
-        "date": "2026-12-13T20:00Z"
-      },
-      "next": {
         "opp": "RC Deportivo La Coruña",
         "hm": false,
-        "date": "2026-12-20T20:00:00Z"
+        "gf": 3,
+        "ga": 0,
+        "date": "2026-12-20T20:00Z"
+      },
+      "next": {
+        "opp": "Getafe CF",
+        "hm": true,
+        "date": "2027-01-03T15:15:00Z"
       }
     },
     {
@@ -171,6 +171,28 @@
     },
     {
       "rank": 9,
+      "name": "Deportivo Alavés",
+      "pts": 24,
+      "s": "mid",
+      "p": 17,
+      "gd": 3,
+      "form": "W,W,D,D,W",
+      "last": {
+        "opp": "Elche CF",
+        "hm": true,
+        "gf": 2,
+        "ga": 0,
+        "date": "2026-12-20T17:30Z"
+      },
+      "next": {
+        "opp": "Real Betis",
+        "hm": false,
+        "date": "2027-01-04T20:00:00Z"
+      },
+      "mv": 1
+    },
+    {
+      "rank": 10,
       "name": "RCD Espanyol",
       "pts": 21,
       "s": "mid",
@@ -188,28 +210,8 @@
         "opp": "FC Barcelona",
         "hm": true,
         "date": "2027-01-02T20:00:00Z"
-      }
-    },
-    {
-      "rank": 10,
-      "name": "Deportivo Alavés",
-      "pts": 21,
-      "s": "mid",
-      "p": 16,
-      "gd": 1,
-      "form": "D,W,W,D,D",
-      "last": {
-        "opp": "Levante UD",
-        "hm": false,
-        "gf": 3,
-        "ga": 3,
-        "date": "2026-12-12T13:00Z"
       },
-      "next": {
-        "opp": "Elche CF",
-        "hm": true,
-        "date": "2026-12-20T17:30:00Z"
-      }
+      "mv": -1
     },
     {
       "rank": 11,
@@ -230,8 +232,7 @@
         "opp": "Atlético de Madrid",
         "hm": true,
         "date": "2027-01-02T13:00:00Z"
-      },
-      "mv": 3
+      }
     },
     {
       "rank": 12,
@@ -252,30 +253,28 @@
         "opp": "Athletic Club",
         "hm": true,
         "date": "2027-01-03T17:30:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 13,
       "name": "RC Deportivo La Coruña",
       "pts": 19,
       "s": "mid",
-      "p": 16,
-      "gd": -4,
-      "form": "D,L,L,W,D",
+      "p": 17,
+      "gd": -7,
+      "form": "L,L,W,D,L",
       "last": {
-        "opp": "Athletic Club",
-        "hm": true,
-        "gf": 1,
-        "ga": 1,
-        "date": "2026-12-13T15:15Z"
-      },
-      "next": {
         "opp": "Real Madrid",
         "hm": true,
-        "date": "2026-12-20T20:00:00Z"
+        "gf": 0,
+        "ga": 3,
+        "date": "2026-12-20T20:00Z"
       },
-      "mv": -1
+      "next": {
+        "opp": "RC Celta de Vigo",
+        "hm": false,
+        "date": "2027-01-03T20:00:00Z"
+      }
     },
     {
       "rank": 14,
@@ -296,8 +295,7 @@
         "opp": "Real Sociedad",
         "hm": false,
         "date": "2027-01-02T17:30:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 15,
@@ -322,6 +320,28 @@
     },
     {
       "rank": 16,
+      "name": "Getafe CF",
+      "pts": 16,
+      "s": "mid",
+      "p": 17,
+      "gd": -17,
+      "form": "L,D,L,L,W",
+      "last": {
+        "opp": "Levante UD",
+        "hm": true,
+        "gf": 1,
+        "ga": 0,
+        "date": "2026-12-20T17:30Z"
+      },
+      "next": {
+        "opp": "Real Madrid",
+        "hm": false,
+        "date": "2027-01-03T15:15:00Z"
+      },
+      "mv": 2
+    },
+    {
+      "rank": 17,
       "name": "RC Celta de Vigo",
       "pts": 14,
       "s": "mid",
@@ -339,69 +359,50 @@
         "opp": "RC Deportivo La Coruña",
         "hm": true,
         "date": "2027-01-03T20:00:00Z"
-      }
-    },
-    {
-      "rank": 17,
-      "name": "Levante UD",
-      "pts": 13,
-      "s": "mid",
-      "p": 16,
-      "gd": -8,
-      "form": "D,D,L,L,D",
-      "last": {
-        "opp": "Deportivo Alavés",
-        "hm": true,
-        "gf": 3,
-        "ga": 3,
-        "date": "2026-12-12T13:00Z"
       },
-      "next": {
-        "opp": "Getafe CF",
-        "hm": false,
-        "date": "2026-12-20T17:30:00Z"
-      }
+      "mv": -1
     },
     {
       "rank": 18,
-      "name": "Getafe CF",
+      "name": "Levante UD",
       "pts": 13,
       "s": "rel",
-      "p": 16,
-      "gd": -18,
-      "form": "L,L,D,L,L",
+      "p": 17,
+      "gd": -9,
+      "form": "D,L,L,D,L",
       "last": {
-        "opp": "Real Sociedad",
+        "opp": "Getafe CF",
         "hm": false,
         "gf": 0,
-        "ga": 2,
-        "date": "2026-12-13T17:30Z"
+        "ga": 1,
+        "date": "2026-12-20T17:30Z"
       },
       "next": {
-        "opp": "Levante UD",
+        "opp": "Valencia CF",
         "hm": true,
-        "date": "2026-12-20T17:30:00Z"
-      }
+        "date": "2027-01-02T15:15:00Z"
+      },
+      "mv": -1
     },
     {
       "rank": 19,
       "name": "Elche CF",
       "pts": 12,
       "s": "rel",
-      "p": 16,
-      "gd": -9,
-      "form": "L,D,L,L,D",
+      "p": 17,
+      "gd": -11,
+      "form": "D,L,L,D,L",
       "last": {
-        "opp": "Sevilla FC",
-        "hm": true,
-        "gf": 0,
-        "ga": 0,
-        "date": "2026-12-11T20:00Z"
-      },
-      "next": {
         "opp": "Deportivo Alavés",
         "hm": false,
-        "date": "2026-12-20T17:30:00Z"
+        "gf": 0,
+        "ga": 2,
+        "date": "2026-12-20T17:30Z"
+      },
+      "next": {
+        "opp": "Málaga CF",
+        "hm": false,
+        "date": "2027-01-03T17:30:00Z"
       }
     },
     {
@@ -435,22 +436,22 @@
     {
       "rank": 1,
       "name": "CD Castellón",
-      "pts": 43,
+      "pts": 46,
       "s": "aup",
-      "p": 18,
-      "gd": 28,
-      "form": "W,D,W,W,W",
+      "p": 19,
+      "gd": 29,
+      "form": "D,W,W,W,W",
       "last": {
-        "opp": "Córdoba CF",
-        "hm": false,
-        "gf": 4,
-        "ga": 1,
-        "date": "2026-12-13T17:30Z"
-      },
-      "next": {
         "opp": "Granada CF",
         "hm": true,
+        "gf": 1,
+        "ga": 0,
         "date": "2026-12-20T20:00Z"
+      },
+      "next": {
+        "opp": "Real Oviedo",
+        "hm": false,
+        "date": "2027-01-03T17:30Z"
       }
     },
     {
@@ -535,30 +536,28 @@
         "opp": "Sporting Gijón",
         "hm": true,
         "date": "2027-01-03T20:00Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 6,
       "name": "Granada CF",
       "pts": 32,
       "s": "plo",
-      "p": 18,
-      "gd": 7,
-      "form": "D,W,D,L,D",
+      "p": 19,
+      "gd": 6,
+      "form": "W,D,L,D,L",
       "last": {
-        "opp": "Girona FC",
-        "hm": true,
-        "gf": 0,
-        "ga": 0,
-        "date": "2026-12-13T15:15Z"
-      },
-      "next": {
         "opp": "CD Castellón",
         "hm": false,
+        "gf": 0,
+        "ga": 1,
         "date": "2026-12-20T20:00Z"
       },
-      "mv": -1
+      "next": {
+        "opp": "UD Almería",
+        "hm": true,
+        "date": "2027-01-02T20:00Z"
+      }
     },
     {
       "rank": 7,
@@ -579,8 +578,7 @@
         "opp": "CE Sabadell",
         "hm": true,
         "date": "2027-01-02T15:15Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 8,
@@ -626,6 +624,28 @@
     },
     {
       "rank": 10,
+      "name": "Sporting Gijón",
+      "pts": 28,
+      "s": "mid",
+      "p": 19,
+      "gd": -1,
+      "form": "L,L,D,D,W",
+      "last": {
+        "opp": "CD Leganés",
+        "hm": true,
+        "gf": 3,
+        "ga": 0,
+        "date": "2026-12-20T17:30Z"
+      },
+      "next": {
+        "opp": "RCD Mallorca",
+        "hm": false,
+        "date": "2027-01-03T20:00Z"
+      },
+      "mv": 3
+    },
+    {
+      "rank": 11,
       "name": "UD Las Palmas",
       "pts": 27,
       "s": "mid",
@@ -643,10 +663,11 @@
         "opp": "CD Tenerife",
         "hm": true,
         "date": "2027-01-03T17:30Z"
-      }
+      },
+      "mv": -1
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Real Oviedo",
       "pts": 26,
       "s": "mid",
@@ -665,10 +686,10 @@
         "hm": true,
         "date": "2027-01-03T17:30Z"
       },
-      "mv": 1
+      "mv": -1
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "CE Sabadell",
       "pts": 25,
       "s": "mid",
@@ -688,27 +709,6 @@
         "date": "2027-01-02T15:15Z"
       },
       "mv": -1
-    },
-    {
-      "rank": 13,
-      "name": "Sporting Gijón",
-      "pts": 25,
-      "s": "mid",
-      "p": 18,
-      "gd": -4,
-      "form": "D,L,L,D,D",
-      "last": {
-        "opp": "SD Eibar",
-        "hm": false,
-        "gf": 0,
-        "ga": 0,
-        "date": "2026-12-13T13:00Z"
-      },
-      "next": {
-        "opp": "CD Leganés",
-        "hm": true,
-        "date": "2026-12-20T17:30Z"
-      }
     },
     {
       "rank": 14,
@@ -733,6 +733,28 @@
     },
     {
       "rank": 15,
+      "name": "FC Andorra",
+      "pts": 23,
+      "s": "mid",
+      "p": 19,
+      "gd": -7,
+      "form": "L,W,W,W,W",
+      "last": {
+        "opp": "Cádiz CF",
+        "hm": true,
+        "gf": 1,
+        "ga": 0,
+        "date": "2026-12-20T17:30Z"
+      },
+      "next": {
+        "opp": "Córdoba CF",
+        "hm": false,
+        "date": "2027-01-03T13:00Z"
+      },
+      "mv": 1
+    },
+    {
+      "rank": 16,
       "name": "CD Eldense",
       "pts": 21,
       "s": "mid",
@@ -750,48 +772,28 @@
         "opp": "Celta Fortuna",
         "hm": false,
         "date": "2026-12-21T19:30Z"
-      }
-    },
-    {
-      "rank": 16,
-      "name": "FC Andorra",
-      "pts": 20,
-      "s": "mid",
-      "p": 18,
-      "gd": -8,
-      "form": "L,L,W,W,W",
-      "last": {
-        "opp": "CD Eldense",
-        "hm": false,
-        "gf": 2,
-        "ga": 1,
-        "date": "2026-12-14T19:30Z"
       },
-      "next": {
-        "opp": "Cádiz CF",
-        "hm": true,
-        "date": "2026-12-20T17:30Z"
-      }
+      "mv": -1
     },
     {
       "rank": 17,
       "name": "CD Leganés",
       "pts": 20,
       "s": "mid",
-      "p": 18,
-      "gd": -10,
-      "form": "W,W,D,L,D",
+      "p": 19,
+      "gd": -13,
+      "form": "W,D,L,D,L",
       "last": {
-        "opp": "AD Ceuta FC",
-        "hm": true,
-        "gf": 3,
-        "ga": 3,
-        "date": "2026-12-12T13:00Z"
-      },
-      "next": {
         "opp": "Sporting Gijón",
         "hm": false,
+        "gf": 0,
+        "ga": 3,
         "date": "2026-12-20T17:30Z"
+      },
+      "next": {
+        "opp": "Celta Fortuna",
+        "hm": true,
+        "date": "2027-01-04T18:00Z"
       }
     },
     {
@@ -862,20 +864,20 @@
       "name": "Cádiz CF",
       "pts": 15,
       "s": "rel",
-      "p": 18,
-      "gd": -2,
-      "form": "D,W,L,L,D",
+      "p": 19,
+      "gd": -3,
+      "form": "W,L,L,D,L",
       "last": {
-        "opp": "CE Sabadell",
-        "hm": true,
-        "gf": 2,
-        "ga": 2,
-        "date": "2026-12-12T15:15Z"
-      },
-      "next": {
         "opp": "FC Andorra",
         "hm": false,
+        "gf": 0,
+        "ga": 1,
         "date": "2026-12-20T17:30Z"
+      },
+      "next": {
+        "opp": "Albacete Balompié",
+        "hm": true,
+        "date": "2027-01-03T15:15Z"
       }
     },
     {
@@ -915,6 +917,11 @@
         "gf": 2,
         "ga": 1,
         "date": "2026-12-12T15:30Z"
+      },
+      "next": {
+        "opp": "SD Eibar",
+        "hm": false,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -931,6 +938,11 @@
         "gf": 3,
         "ga": 2,
         "date": "2026-12-12T19:30Z"
+      },
+      "next": {
+        "opp": "Logroño United",
+        "hm": true,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -947,6 +959,11 @@
         "gf": 0,
         "ga": 0,
         "date": "2026-12-13T11:00Z"
+      },
+      "next": {
+        "opp": "RCD Espanyol",
+        "hm": true,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -963,6 +980,11 @@
         "gf": 2,
         "ga": 0,
         "date": "2026-12-13T11:00Z"
+      },
+      "next": {
+        "opp": "Deportivo Abanca",
+        "hm": true,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -979,6 +1001,11 @@
         "gf": 2,
         "ga": 0,
         "date": "2026-12-13T15:00Z"
+      },
+      "next": {
+        "opp": "Atlético de Madrid",
+        "hm": false,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -995,6 +1022,11 @@
         "gf": 1,
         "ga": 0,
         "date": "2026-12-16T19:00Z"
+      },
+      "next": {
+        "opp": "Granada CF",
+        "hm": false,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -1011,6 +1043,11 @@
         "gf": 1,
         "ga": 1,
         "date": "2026-12-12T14:30Z"
+      },
+      "next": {
+        "opp": "Real Sociedad",
+        "hm": true,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -1027,6 +1064,11 @@
         "gf": 2,
         "ga": 2,
         "date": "2026-12-13T17:30Z"
+      },
+      "next": {
+        "opp": "Real Madrid",
+        "hm": false,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -1043,6 +1085,11 @@
         "gf": 0,
         "ga": 0,
         "date": "2026-12-13T11:00Z"
+      },
+      "next": {
+        "opp": "Madrid CFF",
+        "hm": false,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -1059,6 +1106,11 @@
         "gf": 1,
         "ga": 1,
         "date": "2026-12-12T14:30Z"
+      },
+      "next": {
+        "opp": "Deportivo Alavés",
+        "hm": true,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -1075,6 +1127,11 @@
         "gf": 2,
         "ga": 2,
         "date": "2026-12-13T17:30Z"
+      },
+      "next": {
+        "opp": "Athletic Club",
+        "hm": false,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -1091,6 +1148,11 @@
         "gf": 0,
         "ga": 0,
         "date": "2026-12-13T16:30Z"
+      },
+      "next": {
+        "opp": "FC Barcelona",
+        "hm": true,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -1107,6 +1169,11 @@
         "gf": 0,
         "ga": 2,
         "date": "2026-12-13T15:00Z"
+      },
+      "next": {
+        "opp": "Valencia CF",
+        "hm": true,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -1123,6 +1190,11 @@
         "gf": 0,
         "ga": 1,
         "date": "2026-12-16T19:00Z"
+      },
+      "next": {
+        "opp": "FC Badalona Women",
+        "hm": false,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -1139,6 +1211,11 @@
         "gf": 0,
         "ga": 2,
         "date": "2026-12-13T11:00Z"
+      },
+      "next": {
+        "opp": "CD Tenerife",
+        "hm": true,
+        "date": "2027-01-10T20:00Z"
       }
     },
     {
@@ -1155,6 +1232,11 @@
         "gf": 1,
         "ga": 2,
         "date": "2026-12-12T15:30Z"
+      },
+      "next": {
+        "opp": "Sevilla FC",
+        "hm": false,
+        "date": "2027-01-10T20:00Z"
       }
     }
   ]

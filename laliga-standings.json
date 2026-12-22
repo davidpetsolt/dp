@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:18:09.267Z",
+  "updated": "2026-12-22T03:31:42.809Z",
   "d1": [
     {
       "rank": 1,
@@ -67,17 +67,17 @@
     {
       "rank": 4,
       "name": "Real Betis",
-      "pts": 34,
+      "pts": 31,
       "s": "cl",
       "p": 17,
-      "gd": 6,
-      "form": "W,D,L,W,D",
+      "gd": 4,
+      "form": "D,L,W,D,L",
       "last": {
-        "opp": "Racing de Santander",
-        "hm": true,
+        "opp": "Athletic Club",
+        "hm": false,
         "gf": 1,
-        "ga": 1,
-        "date": "2026-12-12T20:00Z"
+        "ga": 2,
+        "date": "2026-12-21T20:00Z"
       },
       "next": {
         "opp": "Deportivo Alavés",
@@ -108,9 +108,31 @@
     },
     {
       "rank": 6,
-      "name": "Villarreal CF",
+      "name": "Athletic Club",
       "pts": 27,
       "s": "el",
+      "p": 17,
+      "gd": 10,
+      "form": "W,D,W,D,W",
+      "last": {
+        "opp": "Real Betis",
+        "hm": true,
+        "gf": 2,
+        "ga": 1,
+        "date": "2026-12-21T20:00Z"
+      },
+      "next": {
+        "opp": "Racing de Santander",
+        "hm": false,
+        "date": "2027-01-03T17:30:00Z"
+      },
+      "mv": 2
+    },
+    {
+      "rank": 7,
+      "name": "Villarreal CF",
+      "pts": 27,
+      "s": "conf",
       "p": 17,
       "gd": 8,
       "form": "L,W,W,W,W",
@@ -125,13 +147,14 @@
         "opp": "Sevilla FC",
         "hm": true,
         "date": "2027-01-03T13:00:00Z"
-      }
+      },
+      "mv": -1
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Real Sociedad",
       "pts": 25,
-      "s": "conf",
+      "s": "mid",
       "p": 18,
       "gd": -9,
       "form": "L,L,L,W,L",
@@ -146,28 +169,8 @@
         "opp": "CA Osasuna",
         "hm": true,
         "date": "2027-01-02T17:30:00Z"
-      }
-    },
-    {
-      "rank": 8,
-      "name": "Athletic Club",
-      "pts": 24,
-      "s": "mid",
-      "p": 17,
-      "gd": 8,
-      "form": "L,W,D,W,D",
-      "last": {
-        "opp": "RC Deportivo La Coruña",
-        "hm": false,
-        "gf": 1,
-        "ga": 1,
-        "date": "2026-12-13T15:15Z"
       },
-      "next": {
-        "opp": "Racing de Santander",
-        "hm": false,
-        "date": "2027-01-03T17:30:00Z"
-      }
+      "mv": -1
     },
     {
       "rank": 9,
@@ -724,6 +727,28 @@
     },
     {
       "rank": 15,
+      "name": "CD Eldense",
+      "pts": 24,
+      "s": "mid",
+      "p": 19,
+      "gd": -4,
+      "form": "L,W,D,L,W",
+      "last": {
+        "opp": "Celta Fortuna",
+        "hm": false,
+        "gf": 3,
+        "ga": 1,
+        "date": "2026-12-21T19:30Z"
+      },
+      "next": {
+        "opp": "AD Ceuta FC",
+        "hm": true,
+        "date": "2027-01-04T20:00Z"
+      },
+      "mv": 1
+    },
+    {
+      "rank": 16,
       "name": "FC Andorra",
       "pts": 23,
       "s": "mid",
@@ -741,28 +766,8 @@
         "opp": "Córdoba CF",
         "hm": false,
         "date": "2027-01-03T13:00Z"
-      }
-    },
-    {
-      "rank": 16,
-      "name": "CD Eldense",
-      "pts": 21,
-      "s": "mid",
-      "p": 18,
-      "gd": -6,
-      "form": "W,L,W,D,L",
-      "last": {
-        "opp": "FC Andorra",
-        "hm": true,
-        "gf": 1,
-        "ga": 2,
-        "date": "2026-12-14T19:30Z"
       },
-      "next": {
-        "opp": "AD Ceuta FC",
-        "hm": true,
-        "date": "2027-01-04T20:00Z"
-      }
+      "mv": -1
     },
     {
       "rank": 17,
@@ -832,15 +837,15 @@
       "name": "Celta Fortuna",
       "pts": 16,
       "s": "rel",
-      "p": 18,
-      "gd": -8,
-      "form": "L,D,D,L,D",
+      "p": 19,
+      "gd": -10,
+      "form": "D,D,L,D,L",
       "last": {
-        "opp": "UD Las Palmas",
-        "hm": false,
+        "opp": "CD Eldense",
+        "hm": true,
         "gf": 1,
-        "ga": 1,
-        "date": "2026-12-12T20:00Z"
+        "ga": 3,
+        "date": "2026-12-21T19:30Z"
       },
       "next": {
         "opp": "CD Leganés",

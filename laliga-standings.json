@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:31:42.809Z",
+  "updated": "2026-12-22T11:59:11.804Z",
   "d1": [
     {
       "rank": 1,
@@ -125,8 +125,7 @@
         "opp": "Racing de Santander",
         "hm": false,
         "date": "2027-01-03T17:30:00Z"
-      },
-      "mv": 2
+      }
     },
     {
       "rank": 7,
@@ -147,8 +146,7 @@
         "opp": "Sevilla FC",
         "hm": true,
         "date": "2027-01-03T13:00:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 8,
@@ -169,8 +167,7 @@
         "opp": "CA Osasuna",
         "hm": true,
         "date": "2027-01-02T17:30:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 9,
@@ -744,8 +741,7 @@
         "opp": "AD Ceuta FC",
         "hm": true,
         "date": "2027-01-04T20:00Z"
-      },
-      "mv": 1
+      }
     },
     {
       "rank": 16,
@@ -766,8 +762,7 @@
         "opp": "Córdoba CF",
         "hm": false,
         "date": "2027-01-03T13:00Z"
-      },
-      "mv": -1
+      }
     },
     {
       "rank": 17,
@@ -988,7 +983,7 @@
       "s": "mid",
       "p": 14,
       "gd": 2,
-      "form": "W,L,W,L,W",
+      "form": "L,W,L,W",
       "last": {
         "opp": "Sevilla FC",
         "hm": true,
@@ -1198,7 +1193,7 @@
       "s": "rel",
       "p": 14,
       "gd": -14,
-      "form": "L,D,L,L,L",
+      "form": "D,L,L,L",
       "last": {
         "opp": "Athletic Club",
         "hm": true,

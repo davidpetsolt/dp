@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:57:02.296Z",
+  "updated": "2026-12-23T11:45:21.192Z",
   "d1": [
     {
       "rank": 1,
@@ -1046,7 +1046,7 @@
       "s": "mid",
       "p": 14,
       "gd": 1,
-      "form": "D,W,W,W,D",
+      "form": "W,W,W,D",
       "last": {
         "opp": "Deportivo Abanca",
         "hm": true,
@@ -1151,7 +1151,7 @@
       "s": "mid",
       "p": 14,
       "gd": -8,
-      "form": "D,L,L,W,L",
+      "form": "L,L,W,L",
       "last": {
         "opp": "RCD Espanyol",
         "hm": false,

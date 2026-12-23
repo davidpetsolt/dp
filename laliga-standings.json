@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:45:21.192Z",
+  "updated": "2026-12-23T19:18:28.080Z",
   "d1": [
     {
       "rank": 1,
@@ -899,7 +899,7 @@
       "s": "wcl",
       "p": 14,
       "gd": 46,
-      "form": "W,D,W,W,W",
+      "form": "D,W,W,W",
       "last": {
         "opp": "Valencia CF",
         "hm": false,
@@ -1025,7 +1025,7 @@
       "s": "mid",
       "p": 14,
       "gd": -11,
-      "form": "L,L,W,L,D",
+      "form": "L,W,L,D",
       "last": {
         "opp": "FC Badalona Women",
         "hm": true,

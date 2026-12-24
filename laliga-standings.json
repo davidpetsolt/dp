@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:52:10.037Z",
+  "updated": "2026-12-24T19:15:02.630Z",
   "d1": [
     {
       "rank": 1,
@@ -941,7 +941,7 @@
       "s": "wclq",
       "p": 14,
       "gd": 14,
-      "form": "W,W,W,W,D",
+      "form": "W,W,W,D",
       "last": {
         "opp": "Real Sociedad",
         "hm": false,
@@ -1088,7 +1088,7 @@
       "s": "mid",
       "p": 14,
       "gd": -9,
-      "form": "L,D,W,W,D",
+      "form": "D,W,W,D",
       "last": {
         "opp": "Madrid CFF",
         "hm": false,

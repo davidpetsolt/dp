@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:15:02.630Z",
+  "updated": "2026-12-25T02:46:34.707Z",
   "d1": [
     {
       "rank": 1,
@@ -1109,7 +1109,7 @@
       "s": "mid",
       "p": 14,
       "gd": -3,
-      "form": "L,D,L,D,D",
+      "form": "D,L,D,D",
       "last": {
         "opp": "Logroño United",
         "hm": false,
@@ -1214,7 +1214,7 @@
       "s": "rel",
       "p": 14,
       "gd": -15,
-      "form": "W,D,L,L,L",
+      "form": "D,L,L,L",
       "last": {
         "opp": "FC Barcelona",
         "hm": true,

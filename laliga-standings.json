@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:24:47.326Z",
+  "updated": "2026-12-28T13:36:10.340Z",
   "d1": [
     {
       "rank": 1,
@@ -910,7 +910,7 @@
       "next": {
         "opp": "SD Eibar",
         "hm": false,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-09T11:30Z"
       }
     },
     {
@@ -931,7 +931,7 @@
       "next": {
         "opp": "Logroño United",
         "hm": true,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-08T18:00Z"
       }
     },
     {
@@ -952,7 +952,7 @@
       "next": {
         "opp": "RCD Espanyol",
         "hm": true,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-09T18:30Z"
       }
     },
     {
@@ -973,7 +973,7 @@
       "next": {
         "opp": "Deportivo Abanca",
         "hm": true,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-10T11:00Z"
       }
     },
     {
@@ -994,7 +994,7 @@
       "next": {
         "opp": "Atlético de Madrid",
         "hm": false,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-09T18:30Z"
       }
     },
     {
@@ -1015,7 +1015,7 @@
       "next": {
         "opp": "Granada CF",
         "hm": false,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-10T11:00Z"
       }
     },
     {
@@ -1036,7 +1036,7 @@
       "next": {
         "opp": "Real Sociedad",
         "hm": true,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-09T15:00Z"
       }
     },
     {
@@ -1057,7 +1057,7 @@
       "next": {
         "opp": "Real Madrid",
         "hm": false,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-08T18:00Z"
       }
     },
     {
@@ -1078,7 +1078,7 @@
       "next": {
         "opp": "Madrid CFF",
         "hm": false,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-09T15:00Z"
       }
     },
     {
@@ -1099,7 +1099,7 @@
       "next": {
         "opp": "Deportivo Alavés",
         "hm": true,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-09T11:00Z"
       }
     },
     {
@@ -1120,7 +1120,7 @@
       "next": {
         "opp": "Athletic Club",
         "hm": false,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-10T11:00Z"
       }
     },
     {
@@ -1141,7 +1141,7 @@
       "next": {
         "opp": "FC Barcelona",
         "hm": true,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-09T11:30Z"
       }
     },
     {
@@ -1162,7 +1162,7 @@
       "next": {
         "opp": "Valencia CF",
         "hm": true,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-10T11:00Z"
       }
     },
     {
@@ -1183,7 +1183,7 @@
       "next": {
         "opp": "FC Badalona Women",
         "hm": false,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-09T11:00Z"
       }
     },
     {
@@ -1204,7 +1204,7 @@
       "next": {
         "opp": "CD Tenerife",
         "hm": true,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-10T11:00Z"
       }
     },
     {
@@ -1225,7 +1225,7 @@
       "next": {
         "opp": "Sevilla FC",
         "hm": false,
-        "date": "2027-01-10T20:00Z"
+        "date": "2027-01-10T11:00Z"
       }
     }
   ]

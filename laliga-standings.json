@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:25:33.707Z",
+  "updated": "2026-12-29T12:58:00.127Z",
   "d1": [
     {
       "rank": 1,
@@ -983,7 +983,7 @@
       "s": "mid",
       "p": 14,
       "gd": 2,
-      "form": "L,W,L,W",
+      "form": "W,L,W",
       "last": {
         "opp": "Sevilla FC",
         "hm": true,
@@ -1004,7 +1004,7 @@
       "s": "mid",
       "p": 14,
       "gd": -1,
-      "form": "W,L,L,D,W",
+      "form": "L,L,D,W",
       "last": {
         "opp": "Deportivo Alavés",
         "hm": true,

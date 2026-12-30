@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:01:28.251Z",
+  "updated": "2026-12-30T12:10:15.836Z",
   "d1": [
     {
       "rank": 1,
@@ -962,7 +962,7 @@
       "s": "mid",
       "p": 14,
       "gd": 1,
-      "form": "W,L,D,W",
+      "form": "L,D,W",
       "last": {
         "opp": "Granada CF",
         "hm": false,
@@ -1025,7 +1025,7 @@
       "s": "mid",
       "p": 14,
       "gd": -11,
-      "form": "L,W,L,D",
+      "form": "W,L,D",
       "last": {
         "opp": "FC Badalona Women",
         "hm": true,
@@ -1046,7 +1046,7 @@
       "s": "mid",
       "p": 14,
       "gd": 1,
-      "form": "W,W,W,D",
+      "form": "W,W,D",
       "last": {
         "opp": "Deportivo Abanca",
         "hm": true,
@@ -1067,7 +1067,7 @@
       "s": "mid",
       "p": 14,
       "gd": -4,
-      "form": "L,W,D,D",
+      "form": "W,D,D",
       "last": {
         "opp": "Atlético de Madrid",
         "hm": true,

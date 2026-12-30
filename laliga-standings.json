@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:10:15.836Z",
+  "updated": "2026-12-30T19:54:34.519Z",
   "d1": [
     {
       "rank": 1,
@@ -899,7 +899,7 @@
       "s": "wcl",
       "p": 14,
       "gd": 46,
-      "form": "D,W,W,W",
+      "form": "W,W,W",
       "last": {
         "opp": "Valencia CF",
         "hm": false,
@@ -941,7 +941,7 @@
       "s": "wclq",
       "p": 14,
       "gd": 14,
-      "form": "W,W,W,D",
+      "form": "W,W,D",
       "last": {
         "opp": "Real Sociedad",
         "hm": false,
@@ -1109,7 +1109,7 @@
       "s": "mid",
       "p": 14,
       "gd": -3,
-      "form": "D,L,D,D",
+      "form": "L,D,D",
       "last": {
         "opp": "Logroño United",
         "hm": false,
@@ -1151,7 +1151,7 @@
       "s": "mid",
       "p": 14,
       "gd": -8,
-      "form": "L,L,W,L",
+      "form": "L,W,L",
       "last": {
         "opp": "RCD Espanyol",
         "hm": false,
@@ -1193,7 +1193,7 @@
       "s": "rel",
       "p": 14,
       "gd": -14,
-      "form": "D,L,L,L",
+      "form": "L,L,L",
       "last": {
         "opp": "Athletic Club",
         "hm": true,
@@ -1214,7 +1214,7 @@
       "s": "rel",
       "p": 14,
       "gd": -15,
-      "form": "D,L,L,L",
+      "form": "L,L,L",
       "last": {
         "opp": "FC Barcelona",
         "hm": true,
